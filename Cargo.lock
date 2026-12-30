@@ -165,14 +165,14 @@ checksum = "cfe21416a02c693fb9f980befcb230ecc70b0b3d1cc4abf88b9675c4c1457f0c"
 
 [[package]]
 name = "pi-clock-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "pi_result",
 ]
 
 [[package]]
 name = "pi-clock-manual"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "arc-swap",
  "atomic-take",
@@ -185,7 +185,7 @@ dependencies = [
 
 [[package]]
 name = "pi-clock-platform"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "js-sys",
  "pi-clock-core",
